@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Feedback Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Student Feedback Portal</h1>
+    <p>A dynamic website using backend API and MongoDB database</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Submit Feedback</h2>
+
+      <form id="feedbackForm">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label>Course</label>
+        <select id="course" required>
+          <option value="">Select course</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Backend Development">Backend Development</option>
+          <option value="Database Management">Database Management</option>
+          <option value="JavaScript">JavaScript</option>
+        </select>
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Write your feedback" required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+
+      <p id="statusMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Stored Feedback</h2>
+      <button onclick="loadFeedback()">Refresh Data</button>
+      <div id="feedbackList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Web Development Internship Task</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
